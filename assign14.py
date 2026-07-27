@@ -19,7 +19,8 @@ def check_password(password):
     print(f"{password} -> {result}")
 
 
-passwords = ["admin", "Admin123", "Admin@123", "123456", "Hello@12"]
+passwords = input("Enter passwords separated by commas: ").split(",")
+passwords = [p.strip() for p in passwords]
 
 threads = []
 for pwd in passwords:
